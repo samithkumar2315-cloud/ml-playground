@@ -11,7 +11,7 @@
 
 # Core data science stack (all lessons)
 scikit-learn>=1.9,<2
-pandas>=3.0,<4
+pandas>=3.1.2,<4
 numpy>=2.0,<3
 matplotlib>=3.9,<4
 seaborn>=0.13,<0.14
